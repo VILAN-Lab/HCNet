@@ -1,0 +1,17 @@
+opencv-python==4.9.0.80
+spacy==2.3.9
+tensorboard
+tensorboardX
+pillow
+pycocotools
+pyyaml
+omegaconf
+cloudpickle
+hydra-core
+termcolor
+tqdm
+matplotlib
+scikit-image
+geoopt==0.5.1
+numpy>=1.26,<2
+scipy==1.13.1
