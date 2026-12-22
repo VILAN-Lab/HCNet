@@ -1,3 +1,5 @@
+<img src="assets/logo.png" alt="HCNet logo" width="144">
+
 # HCNet (ACM Multimedia 2026)
 
 Hyperbolic Hierarchical Clause Network for weakly supervised multi-task visual grounding.
@@ -67,9 +69,9 @@ Each cell reports localization accuracy at IoU 0.5 and mask mIoU (%), in that or
 
 | Dataset | val | testA | testB | Checkpoint |
 | --- | ---: | ---: | ---: | --- |
-| RefCOCO | 73.03 / 62.35 | 74.77 / 63.82 | 69.54 / 59.66 | [Download](https://huggingface.co/Aadax/HCNet-ACMMM2026-checkpoints/resolve/main/hcnet-refcoco-2301-seg-best.pth?download=true) |
-| RefCOCO+ | 55.64 / 47.33 | 62.05 / 53.69 | 45.84 / 39.15 | [Download](https://huggingface.co/Aadax/HCNet-ACMMM2026-checkpoints/resolve/main/hcnet-refcoco-plus-36423-det-best.pth?download=true) |
-| RefCOCOg | 57.82 / 50.95 | — | — | [Download](https://huggingface.co/Aadax/HCNet-ACMMM2026-checkpoints/resolve/main/hcnet-refcocog-8670-seg-best.pth?download=true) |
+| RefCOCO | 73.03&nbsp;/&nbsp;62.35 | 74.77&nbsp;/&nbsp;63.82 | 69.54&nbsp;/&nbsp;59.66 | [Download](https://huggingface.co/Aadax/HCNet-ACMMM2026-checkpoints/resolve/main/hcnet-refcoco-2301-seg-best.pth?download=true) |
+| RefCOCO+ | 55.64&nbsp;/&nbsp;47.33 | 62.05&nbsp;/&nbsp;53.69 | 45.84&nbsp;/&nbsp;39.15 | [Download](https://huggingface.co/Aadax/HCNet-ACMMM2026-checkpoints/resolve/main/hcnet-refcoco-plus-36423-det-best.pth?download=true) |
+| RefCOCOg | 57.82&nbsp;/&nbsp;50.95 | — | — | [Download](https://huggingface.co/Aadax/HCNet-ACMMM2026-checkpoints/resolve/main/hcnet-refcocog-8670-seg-best.pth?download=true) |
 
 ## Acknowledgments
 
