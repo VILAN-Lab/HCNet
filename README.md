@@ -1,6 +1,4 @@
-<img src="assets/logo.png" alt="HCNet logo" width="144">
-
-# HCNet (ACM Multimedia 2026)
+# <img src="assets/logo.png" alt="HCNet logo" width="64" align="absmiddle"> HCNet (ACM Multimedia 2026)
 
 Hyperbolic Hierarchical Clause Network for weakly supervised multi-task visual grounding.
 
